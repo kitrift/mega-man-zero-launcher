@@ -1,0 +1,11 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Mega Man Zero GBA ROM in this "rom" folder.
+
+Supported images:
+  - AZCE (USA), AZCP (Europe), AZCJ (Japan) dumps;
+  - fan translations and ROM hacks with a "MEGA MAN ZERO" title
+    or the supported file size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
